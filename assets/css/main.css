@@ -166,9 +166,9 @@ h1.h1s{font:600 clamp(34px,5vw,72px)/1 Inter;letter-spacing:-.04em;margin:0 0 26
 .hmx{border-top:1.5px solid var(--ink);margin-top:36px}.hmx a{display:grid;grid-template-columns:64px 1fr 28px;gap:12px;align-items:center;padding:26px 0;border-bottom:1px solid var(--ln);text-decoration:none;transition:.25s}
 .hmx a:hover{padding-left:12px;color:var(--bt)}.hmx b{font:500 13px "Space Grotesk";letter-spacing:.14em;color:var(--bt)}.hmx strong{display:block;font:500 clamp(19px,2.4vw,32px)/1.15 Inter;letter-spacing:-.025em}.hmx em{display:block;font-style:normal;color:var(--mut);font-size:14px;margin-top:4px}.hmx i{font-style:normal;color:var(--bt);font-size:22px}
 .wk3{grid-template-columns:repeat(3,1fr)}@media(max-width:900px){.wk3{grid-template-columns:1fr 1fr}}@media(max-width:600px){.wk3{grid-template-columns:1fr;max-width:360px;margin:0 auto}}
-section.cta{border-top:0;padding:clamp(70px,9vw,120px) 0}section.cta h2{color:#fff;max-width:14ch}section.cta p{color:#b4b9c6}
-section.cta .cta{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 0}section.cta .cta a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:19px 24px;font:700 12.5px Inter;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:.25s;white-space:nowrap}
-section.cta .wa{background:var(--blue);color:#fff;flex:0 1 260px}section.cta .wa:hover{background:#fff;color:#171717}section.cta .em2{border:1.5px solid #fff;color:#fff;flex:0 1 220px}section.cta .em2:hover{background:#fff;color:#171717}
+section.ctab{border-top:0;padding:clamp(70px,9vw,120px) 0}section.ctab h2{color:#fff;max-width:14ch}section.ctab p{color:#b4b9c6}
+section.ctab .cta{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 0}section.ctab .cta a{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:19px 24px;font:700 12.5px Inter;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;transition:.25s;white-space:nowrap}
+section.ctab .wa{background:var(--blue);color:#fff;flex:0 1 260px}section.ctab .wa:hover{background:#fff;color:#171717}section.ctab .em2{border:1.5px solid #fff;color:#fff;flex:0 1 220px}section.ctab .em2:hover{background:#fff;color:#171717}
 #faq{border-top:1px solid var(--ln)}#ai-use .ct{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 #featured .wk{margin-top:36px}
 @media(max-width:600px){section.first{padding-top:calc(120px + env(safe-area-inset-top,0px))}}
@@ -177,6 +177,8 @@ section.cta .wa{background:var(--blue);color:#fff;flex:0 1 260px}section.cta .wa
 .insl{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}.insl a{display:block;border:1px solid var(--ln);padding:30px;text-decoration:none;transition:.3s;background:var(--bg)}.insl a:hover{border-color:var(--blue);transform:translateY(-4px);box-shadow:8px 8px 0 var(--blue)}
 .insl b{font:500 12px "Space Grotesk";letter-spacing:.14em;color:var(--bt)}.insl strong{display:block;font:600 clamp(20px,2.2vw,28px)/1.2 Inter;letter-spacing:-.025em;margin:10px 0}.insl em{display:block;font-style:normal;color:var(--mut);font-size:15px}.insl i{display:inline-block;margin-top:18px;font:600 12px Inter;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--bt)}
 @media(max-width:800px){.insl{grid-template-columns:1fr}}
+.insl.i3{grid-template-columns:repeat(3,1fr)}@media(max-width:1000px){.insl.i3{grid-template-columns:1fr 1fr}}@media(max-width:700px){.insl.i3{grid-template-columns:1fr}}
+.related{margin-top:56px;max-width:none}.related h2{font:600 clamp(22px,2.4vw,30px)/1.15 Inter;letter-spacing:-.03em;margin:0 0 20px;max-width:none}.insl.rel{margin-top:0}
 .bc{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--mut);margin:0 0 28px}.bc a{color:var(--mut);text-decoration:none}.bc a:hover{color:var(--bt)}
 .byline{color:var(--mut);font-size:14px;margin:-6px 0 40px}.byline a{color:var(--ink)}
 .art{max-width:720px}.art p{font-size:17.5px;line-height:1.75;color:var(--ink);max-width:none}.art .lead{font-size:clamp(19px,2vw,22px);line-height:1.6}.art h2{font:600 clamp(24px,2.6vw,32px)/1.15 Inter;letter-spacing:-.03em;margin:48px 0 14px;max-width:none}

@@ -1,0 +1,469 @@
+# Decap CMS configuration for appau.thebrandifi.com
+# Docs: https://decapcms.org/docs/  (Turbo: https://decapcms.org/docs/turbo-connecting-a-site/)
+
+backend:
+  name: turbo-github
+  turbo_site_id: REPLACE_WITH_YOUR_TURBO_SITE_ID   # <-- paste the Site ID from your Decap Turbo dashboard (see README-CMS.md)
+  branch: main
+
+# Images and videos you upload in the dashboard are saved in the repository here
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+site_url: https://appau.thebrandifi.com
+display_url: https://appau.thebrandifi.com
+locale: en
+
+# Simple publishing: "Save" commits to the main branch and Cloudflare Pages rebuilds the site.
+# Drafts are handled with the "Draft" switch on each project and article (drafts are not published).
+# To use Decap's review workflow instead, add:  publish_mode: editorial_workflow
+# (only after checking that your Turbo plan supports it)
+
+collections:
+
+  # ------------------------------------------------------------------ HOMEPAGE
+  - name: homepage
+    label: "Homepage"
+    files:
+      - label: "Homepage content"
+        name: home
+        file: content/home.json
+        fields:
+          - { label: "Page title for Google (SEO title)", name: seo_title, widget: string, hint: "Shown in search results and the browser tab. About 55 characters." }
+          - { label: "Page description for Google", name: seo_description, widget: text, hint: "About 150 characters." }
+          - label: "Top section (hero)"
+            name: hero
+            widget: object
+            fields:
+              - { label: "Small label above the headline", name: kicker, widget: string }
+              - { label: "Headline, first part", name: line1, widget: string }
+              - { label: "Headline, highlighted word", name: highlight, widget: string }
+              - { label: "Headline, blue part", name: accent, widget: string }
+              - { label: "Introduction (large text)", name: lead, widget: text }
+              - { label: "Second paragraph", name: text, widget: text }
+              - { label: "Main button text", name: primary_label, widget: string }
+              - { label: "Main button goes to", name: primary_link, widget: string, hint: "A page like /works/ or a full web address" }
+              - { label: "Second button text", name: secondary_label, widget: string }
+              - { label: "Second button goes to", name: secondary_link, widget: string }
+              - { label: "Tagline", name: tagline, widget: string }
+              - { label: "Logo caption (left)", name: logo_caption_left, widget: string }
+              - { label: "Logo caption (right)", name: logo_caption_right, widget: string }
+              - label: "Labels under the three numbers"
+                name: stat_labels
+                widget: list
+                min: 3
+                max: 3
+                hint: "The numbers themselves are counted automatically from your Works projects and AI tools."
+                field: { label: "Label", name: label, widget: string }
+          - label: "Moving banner words (3 words)"
+            name: ticker
+            widget: list
+            min: 3
+            max: 3
+            field: { label: "Word", name: word, widget: string }
+          - label: "Short About section"
+            name: about_teaser
+            widget: object
+            hint: "The portrait photo is changed on the About page."
+            fields:
+              - { label: "Small label", name: kicker, widget: string }
+              - { label: "Heading", name: heading, widget: string }
+              - { label: "Large text", name: lead, widget: string }
+              - { label: "Paragraph", name: text, widget: text }
+              - { label: "Button text", name: button, widget: string }
+          - label: "Areas of expertise block"
+            name: expertise_block
+            widget: object
+            hint: "The five rows come from the Services page."
+            fields:
+              - { label: "Small label", name: kicker, widget: string }
+              - { label: "Heading", name: heading, widget: string }
+              - { label: "Button text", name: button, widget: string }
+          - label: "Think, Create, Influence section"
+            name: philosophy
+            widget: object
+            fields:
+              - { label: "Small label", name: kicker, widget: string }
+              - { label: "Heading", name: heading, widget: string }
+              - label: "The three parts"
+                name: items
+                widget: list
+                min: 3
+                max: 3
+                fields:
+                  - { label: "Title", name: title, widget: string }
+                  - { label: "Text", name: text, widget: text }
+          - label: "Featured projects"
+            name: featured
+            widget: object
+            fields:
+              - { label: "Small label", name: kicker, widget: string }
+              - { label: "Heading", name: heading, widget: string }
+              - { label: "Button text", name: button, widget: string }
+              - label: "Projects to show (in this order)"
+                name: projects
+                widget: list
+                max: 6
+                field:
+                  label: "Project"
+                  name: project
+                  widget: relation
+                  collection: works
+                  search_fields: ["title"]
+                  value_field: "{{slug}}"
+                  display_fields: ["title"]
+          - label: "Insights block"
+            name: insights_block
+            widget: object
+            hint: "Shows your three newest articles automatically."
+            fields:
+              - { label: "Small label", name: kicker, widget: string }
+              - { label: "Heading", name: heading, widget: string }
+              - { label: "Button text", name: button, widget: string }
+          - label: "Big statement section"
+            name: statement
+            widget: object
+            fields:
+              - { label: "Heading", name: heading, widget: string }
+              - { label: "Heading, underlined part", name: highlight, widget: string }
+              - { label: "Paragraph", name: text, widget: text }
+              - label: "Three lines"
+                name: lines
+                widget: list
+                min: 3
+                max: 3
+                field: { label: "Line", name: line, widget: string }
+
+  # ------------------------------------------------------------------ ABOUT
+  - name: about
+    label: "About"
+    files:
+      - label: "About page"
+        name: about
+        file: content/about.json
+        fields:
+          - { label: "Page title for Google (SEO title)", name: seo_title, widget: string }
+          - { label: "Page description for Google", name: seo_description, widget: text }
+          - { label: "Small label", name: kicker, widget: string }
+          - { label: "Heading", name: heading, widget: string }
+          - { label: "Large introduction text", name: lead, widget: text }
+          - label: "Biography paragraphs"
+            name: paragraphs
+            widget: list
+            field: { label: "Paragraph", name: paragraph, widget: text }
+          - { label: "Profile picture", name: portrait, widget: image, hint: "Use a PNG or WebP with a transparent background. Shown on the About page and Home page." }
+          - { label: "Profile picture description (for accessibility and Google)", name: portrait_alt, widget: string }
+          - { label: "Button text", name: button, widget: string }
+          - label: "At a glance facts"
+            name: glance
+            widget: object
+            hint: "The Profiles and Contact rows are added automatically from Contact & settings."
+            fields:
+              - { label: "Small label", name: kicker, widget: string }
+              - { label: "Heading", name: heading, widget: string }
+              - label: "Facts"
+                name: items
+                widget: list
+                fields:
+                  - { label: "Label", name: label, widget: string }
+                  - { label: "Text", name: value, widget: text }
+          - label: "Experience, education and skills"
+            name: experience
+            widget: object
+            fields:
+              - { label: "Small label", name: kicker, widget: string }
+              - { label: "Heading", name: heading, widget: string }
+              - label: "Three highlight figures"
+                name: highlights
+                widget: list
+                min: 3
+                max: 3
+                fields:
+                  - { label: "Big text (for example 1,000+ units)", name: big, widget: string }
+                  - { label: "Caption", name: caption, widget: string }
+              - label: "Groups (experience, project, education, volunteering)"
+                name: groups
+                widget: list
+                fields:
+                  - { label: "Group title", name: title, widget: string }
+                  - label: "Entries"
+                    name: items
+                    widget: list
+                    fields:
+                      - { label: "Dates", name: date, widget: string }
+                      - { label: "Title", name: title, widget: string }
+                      - { label: "Organisation", name: org, widget: string }
+                      - label: "Bullet points"
+                        name: bullets
+                        widget: list
+                        required: false
+                        field: { label: "Bullet", name: bullet, widget: text }
+                      - { label: "Link text (optional)", name: link_text, widget: string, required: false }
+                      - { label: "Link address (optional)", name: link_url, widget: string, required: false }
+          - label: "Certificates (used for Google profile data)"
+            name: certificates
+            widget: list
+            required: false
+            fields:
+              - { label: "Certificate name", name: name, widget: string }
+              - { label: "Issued by", name: issuer, widget: string }
+              - { label: "Date (YYYY-MM-DD)", name: date, widget: string }
+
+  # ------------------------------------------------------------------ SERVICES
+  - name: services
+    label: "Services"
+    files:
+      - label: "Services page"
+        name: services
+        file: content/services.json
+        fields:
+          - { label: "Page title for Google (SEO title)", name: seo_title, widget: string }
+          - { label: "Page description for Google", name: seo_description, widget: text }
+          - { label: "Small label", name: kicker, widget: string }
+          - { label: "Heading", name: heading, widget: string }
+          - { label: "Large introduction text", name: lead, widget: string }
+          - { label: "Paragraph", name: intro, widget: text }
+          - { label: "Heading above areas of expertise", name: expertise_heading, widget: string }
+          - { label: "Heading above services", name: services_heading, widget: string }
+          - { label: "Button text at the bottom", name: cta_label, widget: string }
+          - { label: "Text of each 'Enquire' link", name: enquire_label, widget: string }
+          - label: "Areas of expertise (add, edit, reorder or delete)"
+            name: expertise
+            widget: list
+            fields:
+              - { label: "Title", name: title, widget: string }
+              - { label: "Description", name: text, widget: text }
+              - { label: "Short line for the Home page", name: home_summary, widget: string }
+              - label: "Skills (small labels)"
+                name: chips
+                widget: list
+                field: { label: "Skill", name: chip, widget: string }
+              - { label: "Highlight as signature expertise", name: signature, widget: boolean, default: false, required: false }
+          - label: "Services (add, edit, reorder or delete)"
+            name: services
+            widget: list
+            fields:
+              - { label: "Service name", name: title, widget: string }
+              - { label: "Description", name: text, widget: text }
+              - { label: "Small tag (for example Paid media)", name: tag, widget: string }
+
+  # ------------------------------------------------------------------ WORKS
+  - name: works
+    label: "Works (Projects)"
+    label_singular: "Project"
+    folder: content/works
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{title}} ({{category}})"
+    sortable_fields: ["title", "category", "weight"]
+    fields:
+      - { label: "Project title", name: title, widget: string }
+      - { label: "Category", name: category, widget: string, hint: "Projects with the same category are grouped under one filter button, for example Health, Retail or Recruitment." }
+      - { label: "Short description", name: description, widget: string }
+      - { label: "Tools or method (line under the picture)", name: tools, widget: string, hint: "For example: AI Motion Graphics" }
+      - { label: "Video file (MP4, 9:16 vertical, ideally under 20 MB)", name: video, widget: file }
+      - { label: "Cover picture for the video", name: poster, widget: image, required: false }
+      - { label: "Order (lower numbers first)", name: weight, widget: number, value_type: int, default: 50 }
+      - { label: "Draft (hide from the website)", name: draft, widget: boolean, default: false, required: false }
+
+  # ------------------------------------------------------------------ INSIGHTS
+  - name: insights
+    label: "Insights (Articles)"
+    label_singular: "Article"
+    folder: content/insights
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{title}} ({{date}})"
+    sortable_fields: ["title", "date", "weight"]
+    fields:
+      - { label: "Article title", name: title, widget: string }
+      - { label: "Title for Google (SEO title)", name: seo_title, widget: string, required: false, hint: "Optional. About 55 characters. If empty, the article title is used." }
+      - { label: "Description for Google", name: description, widget: text, hint: "About 150 characters." }
+      - { label: "Short summary (shown on the article card)", name: summary, widget: text }
+      - label: "Category"
+        name: category
+        widget: select
+        options: ["Strategy", "Social media", "Paid ads", "Video", "AI & video", "Analytics", "Content"]
+      - { label: "Publish date", name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Reading time (minutes)", name: minutes, widget: number, value_type: int, min: 1, default: 5 }
+      - { label: "Featured image (optional)", name: featured_image, widget: image, required: false }
+      - label: "Related articles (optional, up to 3)"
+        name: related
+        widget: list
+        required: false
+        max: 3
+        field: { label: "Article", name: article, widget: relation, collection: insights, search_fields: ["title"], value_field: "{{slug}}", display_fields: ["title"] }
+      - { label: "Order among articles from the same day (lower first)", name: weight, widget: number, value_type: int, default: 50, required: false }
+      - { label: "Draft (hide from the website)", name: draft, widget: boolean, default: false, required: false }
+      - { label: "Article text", name: body, widget: markdown, hint: "The first paragraph is shown as the large introduction. Use Heading 2 for sections." }
+
+  # ------------------------------------------------------------------ CONTACT & SETTINGS
+  - name: contact
+    label: "Contact & Settings"
+    files:
+      - label: "Contact details, social links and site settings"
+        name: site
+        file: content/site.json
+        fields:
+          - { label: "Website address (domain only, no https://)", name: domain, widget: string, hint: "Careful: only change when you move the site to a new address." }
+          - { label: "Your name (site name)", name: site_name, widget: string }
+          - { label: "Brand name", name: alt_name, widget: string }
+          - { label: "Footer line", name: footer_tagline, widget: string }
+          - { label: "Menu button text", name: nav_cta, widget: string }
+          - { label: "Short author biography (shown under articles)", name: author_bio, widget: text }
+          - label: "Contact details"
+            name: contact
+            widget: object
+            fields:
+              - { label: "Main email", name: email, widget: string }
+              - { label: "Second email (optional)", name: email2, widget: string, required: false }
+              - { label: "WhatsApp number, digits only with country code", name: whatsapp, widget: string, hint: "Example: 233552195010" }
+              - { label: "WhatsApp number as displayed", name: whatsapp_display, widget: string }
+              - { label: "Phone number as displayed in the footer", name: phone_local, widget: string }
+              - { label: "Location", name: location, widget: string }
+              - { label: "Map link", name: map_link, widget: string }
+          - label: "Social media links"
+            name: social
+            widget: object
+            hint: "Paste the full profile address. The follow logos appear on the website once at least two are filled in."
+            fields:
+              - { label: "Facebook", name: facebook, widget: string, required: false }
+              - { label: "X", name: x, widget: string, required: false }
+              - { label: "Instagram", name: instagram, widget: string, required: false }
+              - { label: "TikTok", name: tiktok, widget: string, required: false }
+              - { label: "LinkedIn", name: linkedin, widget: string, required: false }
+              - { label: "Canva portfolio", name: canva, widget: string, required: false }
+          - label: "'Let's work together' banner (appears on many pages)"
+            name: cta_band
+            widget: object
+            fields:
+              - { label: "Small label", name: kicker, widget: string }
+              - { label: "Heading", name: heading, widget: string }
+              - { label: "Text", name: text, widget: text }
+              - { label: "WhatsApp button text", name: whatsapp_label, widget: string }
+              - { label: "Contact page button text", name: contact_label, widget: string }
+          - label: "Profile information for Google"
+            name: profile
+            widget: object
+            fields:
+              - { label: "Job title", name: job_title, widget: string }
+              - { label: "Also known as", name: alternate_name, widget: string }
+              - { label: "Description", name: description, widget: text }
+              - { label: "Business you run", name: employer, widget: string }
+              - { label: "University", name: university, widget: string }
+              - { label: "City", name: city, widget: string }
+              - { label: "Country code", name: country_code, widget: string }
+              - label: "Areas of knowledge"
+                name: knows_about
+                widget: list
+                field: { label: "Topic", name: topic, widget: string }
+      - label: "Contact page and FAQ"
+        name: contact_page
+        file: content/contact.json
+        fields:
+          - { label: "Page title for Google (SEO title)", name: seo_title, widget: string }
+          - { label: "Page description for Google", name: seo_description, widget: text }
+          - { label: "Small label", name: kicker, widget: string }
+          - { label: "Green availability badge text", name: chip, widget: string }
+          - { label: "Heading", name: heading, widget: string }
+          - { label: "Heading, blue word", name: highlight, widget: string }
+          - { label: "Paragraph", name: text, widget: text }
+          - { label: "WhatsApp button text", name: whatsapp_button, widget: string }
+          - { label: "Email button text", name: email_button, widget: string }
+          - { label: "Form title", name: form_title, widget: string }
+          - { label: "Form button text", name: form_button, widget: string }
+          - { label: "Note under the form", name: prefer_email_text, widget: string }
+          - { label: "Follow heading", name: follow_label, widget: string }
+          - label: "FAQ"
+            name: faq
+            widget: object
+            fields:
+              - { label: "Small label", name: kicker, widget: string }
+              - { label: "Heading", name: heading, widget: string }
+              - label: "Questions and answers"
+                name: items
+                widget: list
+                fields:
+                  - { label: "Question", name: question, widget: string }
+                  - { label: "Answer", name: answer, widget: text }
+
+  # ------------------------------------------------------------------ OTHER PAGES
+  - name: pages
+    label: "Other pages"
+    files:
+      - label: "AI & Tools page"
+        name: tools
+        file: content/tools.json
+        fields:
+          - { label: "Page title for Google (SEO title)", name: seo_title, widget: string }
+          - { label: "Page description for Google", name: seo_description, widget: text }
+          - { label: "Small label", name: kicker, widget: string }
+          - { label: "Heading", name: heading, widget: string }
+          - { label: "Introduction", name: lead, widget: text }
+          - { label: "Hint box label", name: tip_label, widget: string }
+          - { label: "Hint box title", name: tip_title, widget: string }
+          - { label: "Hint box text", name: tip_text, widget: text }
+          - label: "The three ring names"
+            name: layer_names
+            widget: list
+            min: 3
+            max: 3
+            field: { label: "Name", name: name, widget: string }
+          - label: "Tools and platforms (add, edit, hide or delete)"
+            name: tools
+            widget: list
+            fields:
+              - { label: "Name", name: name, widget: string }
+              - { label: "Ring", name: layer, widget: select, options: [{ label: "Ring 1 (inner)", value: 1 }, { label: "Ring 2 (middle)", value: 2 }, { label: "Ring 3 (outer)", value: 3 }] }
+              - { label: "What it is", name: description, widget: string }
+              - { label: "How you use it", name: usage, widget: string }
+              - { label: "Logo", name: logo, widget: string, required: false, hint: "A logo name already on the site (chatgpt, claude, elevenlabs, email-marketing, facebook, filmora, gemini, google-ads, google-analytics, instagram, linkedin, meta-ads, meta-ai, tiktok, x) or the address of an uploaded logo such as /assets/uploads/my-logo.webp. Leave empty for a text-only tile." }
+              - { label: "Show on the website", name: visible, widget: boolean, default: true, required: false }
+          - label: "'How I use it' section"
+            name: ai_use
+            widget: object
+            fields:
+              - { label: "Small label", name: kicker, widget: string }
+              - { label: "Heading", name: heading, widget: string }
+              - { label: "Large text", name: lead, widget: text }
+              - { label: "Paragraph", name: text, widget: text }
+              - { label: "First button text", name: button1, widget: string }
+              - { label: "Second button text", name: button2, widget: string }
+      - label: "Works page text"
+        name: works_page
+        file: content/works_page.json
+        fields:
+          - { label: "Page title for Google (SEO title)", name: seo_title, widget: string }
+          - { label: "Page description for Google", name: seo_description, widget: text }
+          - { label: "Small label", name: kicker, widget: string }
+          - { label: "Heading", name: heading, widget: string }
+          - { label: "Introduction", name: lead, widget: text }
+          - { label: "Text of the 'show all' filter button", name: all_label, widget: string }
+          - { label: "Note (bold part)", name: note_bold, widget: string }
+          - { label: "Note", name: note, widget: text }
+      - label: "Insights page text"
+        name: insights_page
+        file: content/insights_page.json
+        fields:
+          - { label: "Page title for Google (SEO title)", name: seo_title, widget: string }
+          - { label: "Page description for Google", name: seo_description, widget: text }
+          - { label: "Small label", name: kicker, widget: string }
+          - { label: "Heading", name: heading, widget: string }
+          - { label: "Introduction", name: lead, widget: text }
+      - label: "Privacy page"
+        name: privacy
+        file: content/privacy.json
+        fields:
+          - { label: "Page title for Google (SEO title)", name: seo_title, widget: string }
+          - { label: "Page description for Google", name: seo_description, widget: text }
+          - { label: "Small label", name: kicker, widget: string }
+          - { label: "Heading", name: heading, widget: string }
+          - { label: "Text", name: body, widget: markdown }

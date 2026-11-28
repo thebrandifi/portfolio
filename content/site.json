@@ -1,0 +1,52 @@
+{
+  "domain": "appau.thebrandifi.com",
+  "site_name": "Appau Kofi Enoch",
+  "alt_name": "The Intelligence Mark",
+  "footer_tagline": "DIGITAL MARKETER · ACCRA, GHANA",
+  "nav_cta": "Let’s work together",
+  "contact": {
+    "email": "appau@thebrandifi.com",
+    "email2": "me@appau.thebrandifi.com",
+    "whatsapp": "233552195010",
+    "whatsapp_display": "+233 552 195 010",
+    "phone_local": "055 219 5010",
+    "location": "Accra, Ghana",
+    "map_link": "https://www.google.com/maps/search/Accra,+Ghana"
+  },
+  "social": {
+    "facebook": "",
+    "x": "",
+    "instagram": "",
+    "tiktok": "",
+    "linkedin": "https://www.linkedin.com/in/appauenoch2",
+    "canva": "https://wealthyenoch.my.canva.site/"
+  },
+  "cta_band": {
+    "kicker": "Contact",
+    "heading": "Let’s work together.",
+    "text": "Tell me about your business, your audience and what you want to achieve. I’ll reply with how I can help.",
+    "whatsapp_label": "Chat on WhatsApp",
+    "contact_label": "Contact page"
+  },
+  "profile": {
+    "job_title": "Digital Marketer",
+    "alternate_name": "Enoch Kofi Appau",
+    "description": "Digital marketer based in Accra, Ghana, working across Meta Ads, Google Ads, social media management, content creation, marketing analytics and AI-powered video production.",
+    "employer": "HLB Plux Enterprise",
+    "university": "IPMC University College",
+    "city": "Accra",
+    "country_code": "GH",
+    "knows_about": [
+      "Digital marketing",
+      "Social media marketing",
+      "Meta Ads",
+      "Google Ads",
+      "Google Analytics",
+      "Content creation",
+      "Email marketing",
+      "AI video production",
+      "Motion graphics"
+    ]
+  },
+  "author_bio": "Digital marketer in Accra, Ghana. I run HLB Plux Enterprise and help brands with Meta Ads, Google Ads, social media, content and AI-assisted video."
+}

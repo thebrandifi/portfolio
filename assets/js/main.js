@@ -1,27 +1,22 @@
-const LG={"Claude": "claude", "ElevenLabs": "elevenlabs", "Google Analytics": "google-analytics", "Gemini": "gemini", "Filmora": "filmora", "ChatGPT": "chatgpt", "Meta Ads": "meta-ads", "Google Ads": "google-ads", "TikTok": "tiktok", "Facebook": "facebook", "Email Marketing": "email-marketing", "Instagram": "instagram", "Meta AI": "meta-ai"};
-const BASE=document.body.dataset.base||"";
+const LG={};
+const BASE=document.body.dataset.base||"";const LOGO_SRC=l=>l.indexOf("/")>=0?BASE+l.replace(/^\//,""):BASE+"assets/logos/"+l+".webp";
 const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)];
 const yr=$("#yr");if(yr)yr.textContent=new Date().getFullYear();
 const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
 if($("#orb")){
 /* tool config: visible=false keeps candidate tools hidden until confirmed */
-const TOOLS=[{n:"Meta Ads",l:1,d:"Facebook and Instagram advertising.",u:"Paid campaigns and ad creatives.",v:1},{n:"Google Ads",l:1,d:"Search and display advertising.",u:"Paid search campaigns.",v:1},{n:"Google Analytics",l:1,d:"Website and audience analytics.",u:"Tracking what works.",v:1},{n:"Email Marketing",l:1,d:"Email campaigns and messaging.",u:"Promotional emails and customer follow-up.",v:1},{n:"Facebook",l:2,d:"Social platform.",u:"Page content and ads.",v:1},{n:"Instagram",l:2,d:"Social platform.",u:"Content and community.",v:1},{n:"TikTok",l:2,d:"Short-video platform.",u:"Short-form content.",v:1},{n:"WhatsApp",l:2,d:"Messaging platform.",u:"Customer enquiries and sales conversations.",v:1},{n:"Meta AI",l:3,d:"Meta’s AI assistant.",u:"AI-assisted creation.",v:1},{n:"Filmora",l:3,d:"Video editor.",u:"Video editing.",v:1},{n:"Claude",l:3,d:"AI assistant.",u:"Strategy, scripts and writing.",v:1},{n:"ChatGPT",l:3,d:"AI assistant.",u:"Ideas, scripts and copy.",v:1},{n:"Gemini",l:3,d:"Google’s AI assistant.",u:"Research and creation.",v:1},{n:"ElevenLabs",l:3,d:"AI voice platform.",u:"AI voiceovers.",v:1}];
-const LN=["","Marketing platforms","Social media platforms","AI & creative technologies"],RAD=[0,19,33,46],DUR=[0,60,80,110];
-const ob=$("#orb");ob.insertAdjacentHTML("beforeend",[1,2,3].map(k=>{const L=TOOLS.filter(t=>t.l==k&&t.v);return`<div class="ring r${k}" data-l="${k}" style="--rad:${RAD[k]};--d:${DUR[k]}s;${k==2?"--rd:reverse;--ri:normal":""}">${L.map((t,i)=>`<button class="nd" type="button" data-n="${t.n}" aria-label="${t.n}" style="--a:${Math.round(i*360/L.length+k*28)}deg"><span class="in"><span class="bx">${LG[t.n]?`<img src="${BASE}assets/logos/${LG[t.n]}.webp" alt="${t.n} logo" width="44" height="44" decoding="async">`:`<span class="fb">${t.n}</span>`}</span></span></button>`).join("")}</div>`}).join(""));
+const TOOLS=(window.AKE&&window.AKE.tools)||[];
+const LN=(window.AKE&&window.AKE.layers)||[""],RAD=[0,19,33,46],DUR=[0,60,80,110];
+const ob=$("#orb");ob.insertAdjacentHTML("beforeend",[1,2,3].map(k=>{const L=TOOLS.filter(t=>t.l==k&&t.v);return`<div class="ring r${k}" data-l="${k}" style="--rad:${RAD[k]};--d:${DUR[k]}s;${k==2?"--rd:reverse;--ri:normal":""}">${L.map((t,i)=>`<button class="nd" type="button" data-n="${t.n}" aria-label="${t.n}" style="--a:${Math.round(i*360/L.length+k*28)}deg"><span class="in"><span class="bx">${t.logo?`<img src="${LOGO_SRC(t.logo)}" alt="${t.n} logo" width="44" height="44" decoding="async">`:`<span class="fb">${t.n}</span>`}</span></span></button>`).join("")}</div>`}).join(""));
 const nds=$$(".nd"),tipEl=$("#tip");let cur=-1,hov=0;
 const sh=b=>{const t=TOOLS.find(x=>x.n==b.dataset.n);nds.forEach(x=>x.classList.toggle("on",x==b));cur=nds.indexOf(b);tipEl.innerHTML=`<small>${LN[t.l]}</small><b>${t.n}</b><p>${t.d} ${t.u}</p>`};
 nds.forEach(b=>{b.onmouseenter=b.onfocus=b.onclick=()=>{hov=1;sh(b)}});ob.onmouseleave=()=>{hov=0};
 const hl=k=>{ob.dataset.hl=k||""};$$("#leg button").forEach(b=>{b.onmouseenter=b.onfocus=()=>hl(b.dataset.l);b.onmouseleave=b.onblur=()=>hl("");b.onclick=()=>{const f=nds.find(x=>x.closest(".ring").dataset.l==b.dataset.l);f&&sh(f)}});
 if(!matchMedia("(prefers-reduced-motion:reduce)").matches){setInterval(()=>{if(hov||document.hidden)return;sh(nds[(cur+1)%nds.length])},3200)}
 }
-if($("#wk")){
-/* work */
-const W=[["fchc","Forever Champion Health Centre","Brand reel, 35s","Health","Canva · AI Motion Graphics"],["leap","Leap Organic Healthcare","Product promo, 42s","Health","Canva · AI Video"],["sci","Sciatica health tip","Educational motion graphics, 50s","Health","AI Motion Graphics · Social Media"],["sciF","Sciatica awareness | Forever Champion Health Centre","Full video, 33s","Health","AI Motion Graphics"],["sciW","Sciatica awareness | Wellness Connect","Full video, 32s","Health","AI Motion Graphics"],["hlb","HLB Plux digital antenna","Product ad, 30s","Retail","Meta Ads · AI Video"],["chadoff","Chadoff Collections","Fashion and fragrance ad, 30s","Retail","Meta Ads · AI Video"],["wl","World Link HR","Talent pool promo, 48s","Recruitment","Paid Ads · Motion Graphics"]];
-$("#wk").innerHTML=W.map(w=>`<article class="rv" data-c="${w[3]}"><div class="vf"><video muted loop playsinline preload="none" poster="${BASE}assets/video/${w[0]}.webp" data-v="${w[0]}" aria-label="${w[1]} preview"></video><button type="button" aria-label="Mute or unmute ${w[1]}">❚❚</button></div><small>${w[3]} · ${w[4]}</small><h3>${w[1]}</h3><p>${w[2]}</p></article>`).join("");
-}
 const vs=$$("video"),live=()=>vs.find(v=>v.dataset.s);
 const stop=v=>{v.muted=true;delete v.dataset.s;const f=v.parentElement;f.classList.remove("live","pz");f.querySelector("button").textContent="\u{1F50A}"};
-const vo=new IntersectionObserver(e=>e.forEach(x=>{const v=x.target;if(!v.src)v.src=BASE+"assets/video/"+v.dataset.v+".mp4";if(v.dataset.s){if(!x.isIntersecting){v.pause();stop(v)}return}x.isIntersecting&&!rm?v.play().catch(()=>{}):v.pause()}),{threshold:.35});
+const vo=new IntersectionObserver(e=>e.forEach(x=>{const v=x.target;if(!v.src&&v.dataset.src)v.src=v.dataset.src;if(v.dataset.s){if(!x.isIntersecting){v.pause();stop(v)}return}x.isIntersecting&&!rm?v.play().catch(()=>{}):v.pause()}),{threshold:.35});
 vs.forEach(v=>{vo.observe(v);const f=v.parentElement,b=f.querySelector("button"),h=document.createElement("span");h.className="hint";h.textContent="Tap to play with sound";f.appendChild(h);b.textContent="\u{1F50A}";
 f.onclick=()=>{if(v.dataset.s){if(v.paused){v.play();f.classList.remove("pz")}else{v.pause();h.textContent="Paused. Tap to resume";f.classList.add("pz")}return}
 vs.forEach(o=>{if(o!==v&&o.dataset.s)stop(o)});v.muted=false;v.currentTime=0;v.dataset.s=1;f.classList.add("live");f.classList.remove("pz");h.textContent="Paused. Tap to resume";b.textContent="\u{1F50A}";v.play().catch(()=>{v.muted=true;v.play()})};

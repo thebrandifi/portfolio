@@ -1,0 +1,137 @@
+{
+  "seo_title": "AI & Marketing Tools | Appau Kofi Enoch",
+  "seo_description": "The marketing, social media and AI tools Appau Kofi Enoch works with: Meta Ads, Google Ads, Google Analytics, ChatGPT, Claude, Gemini, ElevenLabs and more.",
+  "kicker": "AI & marketing tools",
+  "heading": "The tools behind the thinking.",
+  "lead": "I combine established digital marketing platforms, creative software and emerging AI technologies to plan, manage, analyse and produce impactful digital experiences.",
+  "tip_label": "Tools & platforms",
+  "tip_title": "Hover or tap a logo",
+  "tip_text": "Logos belong to their respective owners; no partnership or endorsement is implied.",
+  "layer_names": [
+    "Marketing platforms",
+    "Social media platforms",
+    "AI & creative technologies"
+  ],
+  "tools": [
+    {
+      "name": "Meta Ads",
+      "layer": 1,
+      "description": "Facebook and Instagram advertising.",
+      "usage": "Paid campaigns and ad creatives.",
+      "visible": true,
+      "logo": "meta-ads"
+    },
+    {
+      "name": "Google Ads",
+      "layer": 1,
+      "description": "Search and display advertising.",
+      "usage": "Paid search campaigns.",
+      "visible": true,
+      "logo": "google-ads"
+    },
+    {
+      "name": "Google Analytics",
+      "layer": 1,
+      "description": "Website and audience analytics.",
+      "usage": "Tracking what works.",
+      "visible": true,
+      "logo": "google-analytics"
+    },
+    {
+      "name": "Email Marketing",
+      "layer": 1,
+      "description": "Email campaigns and messaging.",
+      "usage": "Promotional emails and customer follow-up.",
+      "visible": true,
+      "logo": "email-marketing"
+    },
+    {
+      "name": "Facebook",
+      "layer": 2,
+      "description": "Social platform.",
+      "usage": "Page content and ads.",
+      "visible": true,
+      "logo": "facebook"
+    },
+    {
+      "name": "Instagram",
+      "layer": 2,
+      "description": "Social platform.",
+      "usage": "Content and community.",
+      "visible": true,
+      "logo": "instagram"
+    },
+    {
+      "name": "TikTok",
+      "layer": 2,
+      "description": "Short-video platform.",
+      "usage": "Short-form content.",
+      "visible": true,
+      "logo": "tiktok"
+    },
+    {
+      "name": "WhatsApp",
+      "layer": 2,
+      "description": "Messaging platform.",
+      "usage": "Customer enquiries and sales conversations.",
+      "visible": true,
+      "logo": ""
+    },
+    {
+      "name": "Meta AI",
+      "layer": 3,
+      "description": "Meta’s AI assistant.",
+      "usage": "AI-assisted creation.",
+      "visible": true,
+      "logo": "meta-ai"
+    },
+    {
+      "name": "Filmora",
+      "layer": 3,
+      "description": "Video editor.",
+      "usage": "Video editing.",
+      "visible": true,
+      "logo": "filmora"
+    },
+    {
+      "name": "Claude",
+      "layer": 3,
+      "description": "AI assistant.",
+      "usage": "Strategy, scripts and writing.",
+      "visible": true,
+      "logo": "claude"
+    },
+    {
+      "name": "ChatGPT",
+      "layer": 3,
+      "description": "AI assistant.",
+      "usage": "Ideas, scripts and copy.",
+      "visible": true,
+      "logo": "chatgpt"
+    },
+    {
+      "name": "Gemini",
+      "layer": 3,
+      "description": "Google’s AI assistant.",
+      "usage": "Research and creation.",
+      "visible": true,
+      "logo": "gemini"
+    },
+    {
+      "name": "ElevenLabs",
+      "layer": 3,
+      "description": "AI voice platform.",
+      "usage": "AI voiceovers.",
+      "visible": true,
+      "logo": "elevenlabs"
+    }
+  ],
+  "ai_use": {
+    "kicker": "How I use it",
+    "heading": "AI as a production tool.",
+    "lead": "I use generative AI as a creative production tool, turning ideas into AI-assisted video and motion graphics.",
+    "text": "It is AI-made content, not traditional filmed production, and I say so on every project. Logos belong to their respective owners; no partnership or endorsement is implied.",
+    "button1": "See the work",
+    "button2": "View services"
+  }
+}

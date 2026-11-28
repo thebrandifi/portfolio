@@ -1,0 +1,84 @@
+{
+  "seo_title": "Appau Kofi Enoch | Digital Marketer in Ghana",
+  "seo_description": "Appau Kofi Enoch is a digital Marketer in Accra, Ghana: Meta Ads, Google Ads, social media management, strategy and AI-powered video production.",
+  "hero": {
+    "kicker": "Digital Marketer in Ghana",
+    "line1": "Strategy meets",
+    "highlight": "creativity.",
+    "accent": "Impact follows.",
+    "lead": "I am Appau Kofi Enoch, a digital marketing professional based in Accra, Ghana. I combine strategy, social media management, online advertising, creative content and AI-powered video production to help brands communicate clearly and connect with their audiences.",
+    "text": "From Meta Ads and Google Ads to social media marketing, promotional content and AI-assisted video, I focus on digital experiences that support brand visibility, audience engagement and business goals.",
+    "primary_label": "Explore my work",
+    "primary_link": "/works/",
+    "secondary_label": "Let’s connect",
+    "secondary_link": "/contact/",
+    "tagline": "THINK. CREATE. INFLUENCE.",
+    "logo_caption_left": "APPAU KOFI ENOCH",
+    "logo_caption_right": "The Intelligence Mark",
+    "stat_labels": [
+      "Client videos",
+      "Industries served",
+      "Tools and platforms"
+    ]
+  },
+  "ticker": [
+    "THINK.",
+    "CREATE.",
+    "INFLUENCE."
+  ],
+  "about_teaser": {
+    "kicker": "About",
+    "heading": "The mind behind the strategy.",
+    "lead": "I turn customer conversations into content that sells.",
+    "text": "Since 2015 I’ve sold face to face, led teams and built my own business, HLB Plux Enterprise. Now I bring that into digital marketing, social media content and AI-powered video.",
+    "button": "More about me"
+  },
+  "expertise_block": {
+    "kicker": "Services",
+    "heading": "What I bring to the table.",
+    "button": "See all services"
+  },
+  "philosophy": {
+    "kicker": "Philosophy",
+    "heading": "Think. Create. Influence.",
+    "items": [
+      {
+        "title": "THINK",
+        "text": "Intelligence begins with understanding. Research, analysis, strategy, audience understanding and spotting opportunities."
+      },
+      {
+        "title": "CREATE",
+        "text": "Ideas become valuable when brought to life. Creative development, content, visual communication and digital experiences."
+      },
+      {
+        "title": "INFLUENCE",
+        "text": "Effective marketing creates meaningful connections. Brand positioning, engagement, communication and business impact."
+      }
+    ]
+  },
+  "featured": {
+    "kicker": "Works",
+    "heading": "Ideas into action.",
+    "button": "See all works",
+    "projects": [
+      "hlb",
+      "sciF",
+      "leap"
+    ]
+  },
+  "insights_block": {
+    "kicker": "Insights",
+    "heading": "Practical ideas for growing brands.",
+    "button": "All insights"
+  },
+  "statement": {
+    "heading": "Good marketing does more than get attention.",
+    "highlight": "It creates meaningful impact.",
+    "text": "Every effective strategy begins with understanding. Every meaningful idea requires creativity. Every successful brand needs influence.",
+    "lines": [
+      "THINK STRATEGICALLY.",
+      "CREATE INTENTIONALLY.",
+      "INFLUENCE MEANINGFULLY."
+    ]
+  }
+}

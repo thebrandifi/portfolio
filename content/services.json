@@ -1,0 +1,139 @@
+{
+  "seo_title": "Digital Marketing Services in Ghana | Appau Kofi Enoch",
+  "seo_description": "Digital marketing services in Ghana: strategy, Meta Ads, Google Ads, social media management, content creation, email marketing, analytics and AI video.",
+  "kicker": "Digital marketing services · Accra, Ghana",
+  "heading": "Digital marketing services in Ghana",
+  "lead": "Creative thinking. Strategic execution.",
+  "intro": "Services for small and medium-sized businesses, entrepreneurs and growing brands in Accra and across Ghana, plus international clients who need AI-powered promotional video and creative content.",
+  "expertise_heading": "What I bring to the table",
+  "services_heading": "How I can help brands",
+  "cta_label": "Start a conversation",
+  "enquire_label": "Enquire about this",
+  "expertise": [
+    {
+      "title": "Digital advertising & paid media",
+      "text": "Paid advertising as a strategic tool for brand visibility, audience engagement and business growth.",
+      "home_summary": "Meta Ads · Google Ads · audience targeting",
+      "chips": [
+        "Meta Ads",
+        "Facebook & Instagram ads",
+        "Google Ads",
+        "Campaign planning",
+        "Audience targeting",
+        "Ad creative",
+        "Monitoring",
+        "Optimisation"
+      ],
+      "signature": false
+    },
+    {
+      "title": "Social media management & marketing",
+      "text": "Building and developing a brand’s presence with a consistent voice and a plan behind every post.",
+      "home_summary": "Content calendars · community · campaigns",
+      "chips": [
+        "Account management",
+        "Strategy",
+        "Content calendars",
+        "Content creation",
+        "Community management",
+        "Campaigns",
+        "Performance monitoring"
+      ],
+      "signature": false
+    },
+    {
+      "title": "Marketing analytics & performance",
+      "text": "Understanding performance so budget and creative decisions are informed by data, not guesswork.",
+      "home_summary": "Google Analytics · reporting",
+      "chips": [
+        "Google Analytics",
+        "Traffic analysis",
+        "Audience insights",
+        "Campaign analysis",
+        "Reporting"
+      ],
+      "signature": false
+    },
+    {
+      "title": "Email marketing & content strategy",
+      "text": "Audience-focused messaging, from campaigns to storytelling, planned around the customer’s journey.",
+      "home_summary": "Campaigns · promotional messaging · storytelling",
+      "chips": [
+        "Email campaigns",
+        "Email content",
+        "Content planning",
+        "Promotional messaging",
+        "Brand storytelling"
+      ],
+      "signature": false
+    },
+    {
+      "title": "AI-powered creative production",
+      "text": "I use generative AI as a creative production tool, turning ideas into AI-assisted video and motion graphics. It is AI-made content, not traditional filmed production.",
+      "home_summary": "AI video · motion graphics · promo content",
+      "chips": [
+        "AI video",
+        "Promo videos",
+        "Motion graphics",
+        "Animated explainers",
+        "Product ads",
+        "Social video",
+        "AI-assisted editing",
+        "Visual storytelling"
+      ],
+      "signature": true
+    }
+  ],
+  "services": [
+    {
+      "title": "Digital Marketing Strategy",
+      "text": "Marketing plans that connect audience, message and channel, built on audience research and competitor awareness.",
+      "tag": "Strategy"
+    },
+    {
+      "title": "Meta Advertising Management",
+      "text": "Facebook and Instagram advertising: campaign setup, audience targeting and ad creatives.",
+      "tag": "Paid media"
+    },
+    {
+      "title": "Google Ads Management",
+      "text": "Google Ads campaigns that put your business in front of customers when they search.",
+      "tag": "Paid media"
+    },
+    {
+      "title": "Social Media Management",
+      "text": "Content planning, posting and community management for business social media in Accra and across Ghana.",
+      "tag": "Social media"
+    },
+    {
+      "title": "Content Creation",
+      "text": "Promotional content, graphics and social posts designed in Canva around what customers respond to.",
+      "tag": "Content"
+    },
+    {
+      "title": "Email Marketing",
+      "text": "Email campaigns and promotional messaging that keep customers engaged.",
+      "tag": "Email"
+    },
+    {
+      "title": "Marketing Analytics",
+      "text": "Google Analytics reporting that shows what is working, so content and budget decisions are based on data.",
+      "tag": "Analytics"
+    },
+    {
+      "title": "AI Video Production",
+      "text": "AI-assisted promotional and product videos for brands in Ghana and abroad. Made with generative AI, not filmed.",
+      "tag": "AI video"
+    },
+    {
+      "title": "Motion Graphics & Animation",
+      "text": "Animated explainers and branded motion graphics for social media and ads.",
+      "tag": "Motion"
+    },
+    {
+      "title": "AI-Powered Promotional Content",
+      "text": "Promotional content made with ChatGPT, Claude, Canva and Google Flow, sized for each channel.",
+      "tag": "AI content"
+    }
+  ]
+}
