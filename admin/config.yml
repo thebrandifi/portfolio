@@ -1,10 +1,11 @@
 # Decap CMS configuration for appau.thebrandifi.com
 # Docs: https://decapcms.org/docs/  (Turbo: https://decapcms.org/docs/turbo-connecting-a-site/)
 
+
 backend:
   name: turbo-github
-  turbo_site_id: REPLACE_WITH_YOUR_TURBO_SITE_ID   # <-- paste the Site ID from your Decap Turbo dashboard (see README-CMS.md)
-  branch: main
+  turbo_site_id: c0abc09e-e142-4d88-a655-d151d2a44436
+
 
 # Images and videos you upload in the dashboard are saved in the repository here
 media_folder: assets/uploads
