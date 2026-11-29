@@ -1,18 +1,30 @@
 
-name: Test CMS Website Build
+name: Build and Deploy Brandifi Website
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
 
 jobs:
-  build:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
 
     steps:
-      - name: Get repository files
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -20,7 +32,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install test dependency
+      - name: Install dependencies
         run: pip install PyYAML
 
       - name: Run CMS tests
@@ -29,9 +41,11 @@ jobs:
       - name: Build website
         run: python build.py
 
-      - name: Save website build for inspection
-        uses: actions/upload-artifact@v4
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: brandifi-website-preview
           path: dist/
-          if-no-files-found: error
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
