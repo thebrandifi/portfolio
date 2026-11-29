@@ -1,1 +1,37 @@
 
+name: Test CMS Website Build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get repository files
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test dependency
+        run: pip install PyYAML
+
+      - name: Run CMS tests
+        run: python tests/test_cms.py
+
+      - name: Build website
+        run: python build.py
+
+      - name: Save website build for inspection
+        uses: actions/upload-artifact@v4
+        with:
+          name: brandifi-website-preview
+          path: dist/
+          if-no-files-found: error
