@@ -1,10 +1,10 @@
 {
   "title": "Egg Falling Hook",
   "category": "Transition",
-  "description": "Transition",
-  "tools": "Reel, 30s",
+  "description": "Transition Hook, 30s",
+  "tools": "Reel",
   "video": "/assets/uploads/egg-fall-hook.mp4",
-  "poster": "/assets/uploads/10-tagline-centred_color-for-dark.png",
+  "poster": "/assets/uploads/07-badge-round_color.png",
   "weight": 10,
   "draft": false
 }
