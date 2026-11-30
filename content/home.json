@@ -2,24 +2,24 @@
   "seo_title": "Appau Kofi Enoch | Digital Marketer in Ghana",
   "seo_description": "Appau Kofi Enoch is a digital Marketer in Accra, Ghana: Meta Ads, Google Ads, social media management, strategy and AI-powered video production.",
   "hero": {
-    "kicker": "Digital Marketer in Ghana",
-    "line1": "Strategy meets",
-    "highlight": "creativity.",
-    "accent": "Impact follows.",
-    "lead": "I am Appau Kofi Enoch, a digital marketing professional based in Accra, Ghana. I combine strategy, social media management, online advertising, creative content and AI-powered video production to help brands communicate clearly and connect with their audiences.",
-    "text": "From Meta Ads and Google Ads to social media marketing, promotional content and AI-assisted video, I focus on digital experiences that support brand visibility, audience engagement and business goals.",
-    "primary_label": "Explore my work",
-    "primary_link": "/works/",
-    "secondary_label": "Let’s connect",
     "secondary_link": "/contact/",
-    "tagline": "THINK. CREATE. INFLUENCE.",
-    "logo_caption_left": "APPAU KOFI ENOCH",
-    "logo_caption_right": "The Intelligence Mark",
+    "secondary_label": "Let’s connect",
     "stat_labels": [
       "Client videos",
       "Industries served",
       "Tools and platforms"
-    ]
+    ],
+    "accent": "Impact follows.",
+    "text": "From Meta Ads and Google Ads to social media marketing, promotional content and AI-assisted video, I focus on digital experiences that support brand visibility, audience engagement and business goals.",
+    "tagline": "THINK. CREATE. INFLUENCE.",
+    "logo_caption_right": "The Intelligence Mark",
+    "kicker": "Digital Marketer in Ghana",
+    "highlight": "creativity.",
+    "logo_caption_left": "APPAU KOFI ENOCH",
+    "primary_link": "/works/",
+    "primary_label": "Explore my work",
+    "lead": "I am Appau Kofi Enoch, a digital marketing professional based in Accra, Ghana. I combine strategy, social media management, online advertising, creative content and AI-powered video production to help brands communicate clearly and connect with their audiences.",
+    "line1": "Strategy meets"
   },
   "ticker": [
     "THINK.",
@@ -62,7 +62,7 @@
     "button": "See all works",
     "projects": [
       "hlb",
-      "sciF",
+      "attention-grabbing-hooks",
       "leap"
     ]
   },
