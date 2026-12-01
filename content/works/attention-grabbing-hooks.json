@@ -1,9 +1,10 @@
 {
   "title": "Attention Grabbing Hooks",
-  "category": "Reels",
+  "category": "Transition",
   "description": "Hooks, 32s",
   "tools": "Reels",
   "video": "/assets/uploads/bullet-dog-2.mp4",
+  "poster": "/assets/uploads/07-badge-round_color.png",
   "weight": 9,
   "draft": false
 }
